@@ -32,10 +32,10 @@
             menuStrip1 = new MenuStrip();
             menuStrip2 = new MenuStrip();
             фильтрыToolStripMenuItem = new ToolStripMenuItem();
-            справкаToolStripMenuItem = new ToolStripMenuItem();
             всеToolStripMenuItem = new ToolStripMenuItem();
             наРукахToolStripMenuItem = new ToolStripMenuItem();
             свободныеToolStripMenuItem = new ToolStripMenuItem();
+            справкаToolStripMenuItem = new ToolStripMenuItem();
             оПрограммеToolStripMenuItem = new ToolStripMenuItem();
             textTitle = new TextBox();
             label2 = new Label();
@@ -45,6 +45,9 @@
             radioButtonIssued = new RadioButton();
             radioButtonFree = new RadioButton();
             listViewBooks = new ListView();
+            buttonIssue = new Button();
+            labelCounts = new Label();
+            labelCounts2 = new Label();
             menuStrip2.SuspendLayout();
             SuspendLayout();
             // 
@@ -81,6 +84,24 @@
             фильтрыToolStripMenuItem.Size = new Size(69, 20);
             фильтрыToolStripMenuItem.Text = "Фильтры";
             // 
+            // всеToolStripMenuItem
+            // 
+            всеToolStripMenuItem.Name = "всеToolStripMenuItem";
+            всеToolStripMenuItem.Size = new Size(137, 22);
+            всеToolStripMenuItem.Text = "Все";
+            // 
+            // наРукахToolStripMenuItem
+            // 
+            наРукахToolStripMenuItem.Name = "наРукахToolStripMenuItem";
+            наРукахToolStripMenuItem.Size = new Size(137, 22);
+            наРукахToolStripMenuItem.Text = "На руках";
+            // 
+            // свободныеToolStripMenuItem
+            // 
+            свободныеToolStripMenuItem.Name = "свободныеToolStripMenuItem";
+            свободныеToolStripMenuItem.Size = new Size(137, 22);
+            свободныеToolStripMenuItem.Text = "Свободные";
+            // 
             // справкаToolStripMenuItem
             // 
             справкаToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { оПрограммеToolStripMenuItem });
@@ -88,28 +109,10 @@
             справкаToolStripMenuItem.Size = new Size(65, 20);
             справкаToolStripMenuItem.Text = "Справка";
             // 
-            // всеToolStripMenuItem
-            // 
-            всеToolStripMenuItem.Name = "всеToolStripMenuItem";
-            всеToolStripMenuItem.Size = new Size(180, 22);
-            всеToolStripMenuItem.Text = "Все";
-            // 
-            // наРукахToolStripMenuItem
-            // 
-            наРукахToolStripMenuItem.Name = "наРукахToolStripMenuItem";
-            наРукахToolStripMenuItem.Size = new Size(180, 22);
-            наРукахToolStripMenuItem.Text = "На руках";
-            // 
-            // свободныеToolStripMenuItem
-            // 
-            свободныеToolStripMenuItem.Name = "свободныеToolStripMenuItem";
-            свободныеToolStripMenuItem.Size = new Size(180, 22);
-            свободныеToolStripMenuItem.Text = "Свободные";
-            // 
             // оПрограммеToolStripMenuItem
             // 
             оПрограммеToolStripMenuItem.Name = "оПрограммеToolStripMenuItem";
-            оПрограммеToolStripMenuItem.Size = new Size(180, 22);
+            оПрограммеToolStripMenuItem.Size = new Size(149, 22);
             оПрограммеToolStripMenuItem.Text = "О программе";
             // 
             // textTitle
@@ -186,11 +189,41 @@
             listViewBooks.UseCompatibleStateImageBehavior = false;
             listViewBooks.View = View.Details;
             // 
+            // buttonIssue
+            // 
+            buttonIssue.Location = new Point(544, 129);
+            buttonIssue.Name = "buttonIssue";
+            buttonIssue.Size = new Size(124, 23);
+            buttonIssue.TabIndex = 11;
+            buttonIssue.Text = "Вадть/вернуть";
+            buttonIssue.UseVisualStyleBackColor = true;
+            // 
+            // labelCounts
+            // 
+            labelCounts.AutoSize = true;
+            labelCounts.Location = new Point(12, 426);
+            labelCounts.Name = "labelCounts";
+            labelCounts.Size = new Size(75, 15);
+            labelCounts.TabIndex = 12;
+            labelCounts.Text = "Всего книг:0";
+            // 
+            // labelCounts2
+            // 
+            labelCounts2.AutoSize = true;
+            labelCounts2.Location = new Point(112, 426);
+            labelCounts2.Name = "labelCounts2";
+            labelCounts2.Size = new Size(61, 15);
+            labelCounts2.TabIndex = 13;
+            labelCounts2.Text = "Выдано: 0";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(labelCounts2);
+            Controls.Add(labelCounts);
+            Controls.Add(buttonIssue);
             Controls.Add(listViewBooks);
             Controls.Add(radioButtonFree);
             Controls.Add(radioButtonIssued);
@@ -230,5 +263,8 @@
         private RadioButton radioButtonIssued;
         private RadioButton radioButtonFree;
         private ListView listViewBooks;
+        private Button buttonIssue;
+        private Label labelCounts;
+        private Label labelCounts2;
     }
 }

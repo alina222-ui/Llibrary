@@ -6,5 +6,10 @@ namespace Llibrary
         {
             InitializeComponent();
         }
+
+        private void listViewBooks_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
