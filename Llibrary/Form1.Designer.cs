@@ -48,6 +48,7 @@
             buttonIssue = new Button();
             labelCounts = new Label();
             labelCounts2 = new Label();
+            button1 = new Button();
             menuStrip2.SuspendLayout();
             SuspendLayout();
             // 
@@ -216,11 +217,21 @@
             labelCounts2.TabIndex = 13;
             labelCounts2.Text = "Выдано: 0";
             // 
+            // button1
+            // 
+            button1.Location = new Point(544, 167);
+            button1.Name = "button1";
+            button1.Size = new Size(129, 23);
+            button1.TabIndex = 14;
+            button1.Text = "Удалить";
+            button1.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(button1);
             Controls.Add(labelCounts2);
             Controls.Add(labelCounts);
             Controls.Add(buttonIssue);
@@ -266,5 +277,6 @@
         private Button buttonIssue;
         private Label labelCounts;
         private Label labelCounts2;
+        private Button button1;
     }
 }
